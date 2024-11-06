@@ -1,0 +1,22 @@
+# Ignore system files and directories outside the project
+.DS_Store
+.Trash
+.cache/
+.local/
+.npm/
+.ssh/
+.zshrc
+.zsh_history
+.viminfo
+.vscode/
+Library/
+Desktop/
+Documents/
+Downloads/
+Dropbox/
+
+# Ignore all files and directories outside the project root
+../../*
+
+# Include only the current project directory
+!./

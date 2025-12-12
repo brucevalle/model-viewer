@@ -114,8 +114,8 @@ function initializeControls(elements) {
     const environments = {
         neutral: 'neutral',
         studio: 'legacy',
-        warehouse: 'whipple_creek_regional_park_04_1k.hdr',
-        outdoor: 'aircraft_workshop_01_1k.hdr'
+        warehouse: 'assets/environments/warehouse.hdr',
+        outdoor: 'assets/environments/outdoor.hdr'
     };
 
     elements.environmentSelector.addEventListener('change', (e) => {
